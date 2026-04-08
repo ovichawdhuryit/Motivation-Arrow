@@ -2,7 +2,7 @@ import matplotlib.pyplot as plt
 from matplotlib.animation import FuncAnimation
 import numpy as np
 
-# ====================== SETTINGS ======================
+
 fig, ax = plt.subplots(figsize=(5,6), facecolor='black')
 ax.set_facecolor('black')
 ax.set_xlim(-6, 6)
